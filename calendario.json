@@ -441,7 +441,9 @@
     "redes": [
       "yt"
     ],
-    "hecho": {}
+    "hecho": {
+      "yt": "manual"
+    }
   },
   {
     "video": "cola/2026-12-11-caiman/video.mp4",
