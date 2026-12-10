@@ -1,0 +1,42 @@
+name: Publicar videos
+on:
+  schedule:
+    - cron: "0 17 * * *"   # 12:00 p. m. Bogotá: sube y programa YouTube + Facebook
+    - cron: "5 0 * * *"    # 7:05 p. m. Bogotá: Instagram + comentarios
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Claves
+        env:
+          SECRETOS_JSON: ${{ secrets.SECRETOS_JSON }}
+        run: |
+          if [ -z "$SECRETOS_JSON" ]; then echo "Falta el secreto SECRETOS_JSON"; exit 1; fi
+          printf '%s' "$SECRETOS_JSON" > secretos.json
+      - name: Publicar
+        run: |
+          python publicar.py calendario calendario.json || true
+          python publicar.py auto-respuestas || true
+          python publicar.py responder || true
+          python publicar.py comentarios || true
+          rm -f secretos.json
+      - name: Guardar estado
+        run: |
+          git config user.name "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          git add calendario.json respuestas.json comentarios-pendientes.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Estado del publicador $(date -u +%F_%H%M)" && git push)
