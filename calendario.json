@@ -1,971 +1,973 @@
 [
-  {
-    "video": "cola/2026-11-22-llorona/video.mp4",
-    "meta": "cola/2026-11-22-llorona/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "LtfwYLZJqq8"
-    }
-  },
-  {
-    "video": "cola/2026-11-23-silbon/video.mp4",
-    "meta": "cola/2026-11-23-silbon/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "pZFrjopw9bQ"
-    }
-  },
-  {
-    "video": "cola/2026-11-23-llorona-meta/video.mp4",
-    "meta": "cola/2026-11-23-llorona-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "1453685499596573",
-      "ig": "manual"
-    }
-  },
-  {
-    "video": "cola/2026-11-24-silbon-meta/video.mp4",
-    "meta": "cola/2026-11-24-silbon-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "3296188480591208",
-      "ig": "manual"
-    }
-  },
-  {
-    "video": "cola/2026-11-24-tunda/video.mp4",
-    "meta": "cola/2026-11-24-tunda/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "70DbJQFbw_g"
-    }
-  },
-  {
-    "video": "cola/2026-12-01-hqnp-ep2/video.mp4",
-    "meta": "cola/2026-12-01-hqnp-ep2/meta.json",
-    "miniatura": "cola/2026-12-01-hqnp-ep2/miniatura.png",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "clLyx-pPSKc"
-    },
-    "extras_pendientes": true
-  },
-  {
-    "video": "cola/2026-11-25-hqnp-ep1-short1/video.mp4",
-    "meta": "cola/2026-11-25-hqnp-ep1-short1/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "3bKSNoe3pYo"
-    }
-  },
-  {
-    "video": "cola/2026-11-27-hqnp-ep1-short2/video.mp4",
-    "meta": "cola/2026-11-27-hqnp-ep1-short2/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "HQUTdiRpsV8"
-    }
-  },
-  {
-    "video": "cola/2026-11-29-hqnp-ep1-short3/video.mp4",
-    "meta": "cola/2026-11-29-hqnp-ep1-short3/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "FbeQ9Zp7SGo"
-    }
-  },
-  {
-    "video": "cola/2026-12-02-hqnp-ep2-short1/video.mp4",
-    "meta": "cola/2026-12-02-hqnp-ep2-short1/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "_zKLqRv1yrg"
-    }
-  },
-  {
-    "video": "cola/2026-12-04-hqnp-ep2-short2/video.mp4",
-    "meta": "cola/2026-12-04-hqnp-ep2-short2/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "LT3dWJwTbSI"
-    }
-  },
-  {
-    "video": "cola/2026-12-06-hqnp-ep2-short3/video.mp4",
-    "meta": "cola/2026-12-06-hqnp-ep2-short3/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "6b3NCp0CeQI"
-    }
-  },
-  {
-    "video": "cola/2026-11-25-sombreron/video.mp4",
-    "meta": "cola/2026-11-25-sombreron/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "z16aFhQWtdA"
-    }
-  },
-  {
-    "video": "cola/2026-11-25-tunda-meta/video.mp4",
-    "meta": "cola/2026-11-25-tunda-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "2372506420181084",
-      "ig": "manual"
-    }
-  },
-  {
-    "video": "cola/2026-11-26-muelona/video.mp4",
-    "meta": "cola/2026-11-26-muelona/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "KM4_VnZ55As"
-    }
-  },
-  {
-    "video": "cola/2026-11-26-sombreron-meta/video.mp4",
-    "meta": "cola/2026-11-26-sombreron-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "1767761454325959",
-      "ig": "manual"
-    }
-  },
-  {
-    "video": "cola/2026-11-27-candileja/video.mp4",
-    "meta": "cola/2026-11-27-candileja/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "LKVUZPNoLmA"
-    }
-  },
-  {
-    "video": "cola/2026-11-27-muelona-meta/video.mp4",
-    "meta": "cola/2026-11-27-muelona-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "1107118045660048",
-      "ig": "fallo-api"
-    }
-  },
-  {
-    "video": "cola/2026-11-28-hojarasquin/video.mp4",
-    "meta": "cola/2026-11-28-hojarasquin/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "FpXk0l3cqxU"
-    }
-  },
-  {
-    "video": "cola/2026-11-28-candileja-meta/video.mp4",
-    "meta": "cola/2026-11-28-candileja-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "1182621004215078",
-      "ig": "fallo-api"
-    }
-  },
-  {
-    "video": "cola/2026-11-29-mula/video.mp4",
-    "meta": "cola/2026-11-29-mula/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "9J6qR5_eics"
-    }
-  },
-  {
-    "video": "cola/2026-11-29-hojarasquin-meta/video.mp4",
-    "meta": "cola/2026-11-29-hojarasquin-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "1883312355995423",
-      "ig": "fallo-api"
-    }
-  },
-  {
-    "video": "cola/2026-11-30-duende/video.mp4",
-    "meta": "cola/2026-11-30-duende/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "22lBMiLd-hk"
-    }
-  },
-  {
-    "video": "cola/2026-11-30-mula-meta/video.mp4",
-    "meta": "cola/2026-11-30-mula-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "1631694568702375",
-      "ig": "fallo-api"
-    }
-  },
-  {
-    "video": "cola/2026-12-01-pollo/video.mp4",
-    "meta": "cola/2026-12-01-pollo/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "zcXLm7IX5wM"
-    }
-  },
-  {
-    "video": "cola/2026-12-01-duende-meta/video.mp4",
-    "meta": "cola/2026-12-01-duende-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "2140689760150222",
-      "ig": "fallo-api"
-    }
-  },
-  {
-    "video": "cola/2026-12-02-pollo-meta/video.mp4",
-    "meta": "cola/2026-12-02-pollo-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {
-      "fb": "2492054101328681",
-      "ig": "fallo-api"
-    }
-  },
-  {
-    "video": "cola/2026-12-08-hqnp-ep3/video.mp4",
-    "meta": "cola/2026-12-08-hqnp-ep3/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "5O1puNPSVmU"
-    },
-    "miniatura": "cola/2026-12-08-hqnp-ep3/miniatura.png",
-    "extras_pendientes": true
-  },
-  {
-    "video": "cola/2026-12-09-hqnp-ep3-short1/video.mp4",
-    "meta": "cola/2026-12-09-hqnp-ep3-short1/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "rKSE7dF9BMA"
-    }
-  },
-  {
-    "video": "cola/2026-12-11-hqnp-ep3-short2/video.mp4",
-    "meta": "cola/2026-12-11-hqnp-ep3-short2/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-13-hqnp-ep3-short3/video.mp4",
-    "meta": "cola/2026-12-13-hqnp-ep3-short3/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-15-hqnp-ep4/video.mp4",
-    "meta": "cola/2026-12-15-hqnp-ep4/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {},
-    "miniatura": "cola/2026-12-15-hqnp-ep4/miniatura.png"
-  },
-  {
-    "video": "cola/2026-12-16-hqnp-ep4-short1/video.mp4",
-    "meta": "cola/2026-12-16-hqnp-ep4-short1/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-18-hqnp-ep4-short2/video.mp4",
-    "meta": "cola/2026-12-18-hqnp-ep4-short2/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-20-hqnp-ep4-short3/video.mp4",
-    "meta": "cola/2026-12-20-hqnp-ep4-short3/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-22-hqnp-ep5/video.mp4",
-    "meta": "cola/2026-12-22-hqnp-ep5/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {},
-    "miniatura": "cola/2026-12-22-hqnp-ep5/miniatura.png"
-  },
-  {
-    "video": "cola/2026-12-23-hqnp-ep5-short1/video.mp4",
-    "meta": "cola/2026-12-23-hqnp-ep5-short1/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-25-hqnp-ep5-short2/video.mp4",
-    "meta": "cola/2026-12-25-hqnp-ep5-short2/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-27-hqnp-ep5-short3/video.mp4",
-    "meta": "cola/2026-12-27-hqnp-ep5-short3/meta.json",
-    "canal": "historias",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-10-madreagua/video.mp4",
-    "meta": "cola/2026-12-10-madreagua/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {
-      "yt": "manual"
-    }
-  },
-  {
-    "video": "cola/2026-12-11-caiman/video.mp4",
-    "meta": "cola/2026-12-11-caiman/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-11-madreagua-meta/video.mp4",
-    "meta": "cola/2026-12-11-madreagua-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-12-caiman-meta/video.mp4",
-    "meta": "cola/2026-12-12-caiman-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-12-riviel/video.mp4",
-    "meta": "cola/2026-12-12-riviel/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-13-mancarita/video.mp4",
-    "meta": "cola/2026-12-13-mancarita/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-13-riviel-meta/video.mp4",
-    "meta": "cola/2026-12-13-riviel-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-14-bracamonte/video.mp4",
-    "meta": "cola/2026-12-14-bracamonte/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-14-mancarita-meta/video.mp4",
-    "meta": "cola/2026-12-14-mancarita-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-15-bracamonte-meta/video.mp4",
-    "meta": "cola/2026-12-15-bracamonte-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-15-cura/video.mp4",
-    "meta": "cola/2026-12-15-cura/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-16-cura-meta/video.mp4",
-    "meta": "cola/2026-12-16-cura-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-16-tunjo/video.mp4",
-    "meta": "cola/2026-12-16-tunjo/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-17-tunjo-meta/video.mp4",
-    "meta": "cola/2026-12-17-tunjo-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-17-viuda/video.mp4",
-    "meta": "cola/2026-12-17-viuda/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-18-griton/video.mp4",
-    "meta": "cola/2026-12-18-griton/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-18-viuda-meta/video.mp4",
-    "meta": "cola/2026-12-18-viuda-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-19-basilisco/video.mp4",
-    "meta": "cola/2026-12-19-basilisco/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-19-griton-meta/video.mp4",
-    "meta": "cola/2026-12-19-griton-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-20-basilisco-meta/video.mp4",
-    "meta": "cola/2026-12-20-basilisco-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-20-sirena/video.mp4",
-    "meta": "cola/2026-12-20-sirena/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-21-anima/video.mp4",
-    "meta": "cola/2026-12-21-anima/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-21-sirena-meta/video.mp4",
-    "meta": "cola/2026-12-21-sirena-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-22-anima-meta/video.mp4",
-    "meta": "cola/2026-12-22-anima-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-22-patetarro/video.mp4",
-    "meta": "cola/2026-12-22-patetarro/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-23-guando/video.mp4",
-    "meta": "cola/2026-12-23-guando/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-23-patetarro-meta/video.mp4",
-    "meta": "cola/2026-12-23-patetarro-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-24-caballo/video.mp4",
-    "meta": "cola/2026-12-24-caballo/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-24-guando-meta/video.mp4",
-    "meta": "cola/2026-12-24-guando-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-25-caballo-meta/video.mp4",
-    "meta": "cola/2026-12-25-caballo-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-25-machete/video.mp4",
-    "meta": "cola/2026-12-25-machete/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-26-machete-meta/video.mp4",
-    "meta": "cola/2026-12-26-machete-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-26-monja/video.mp4",
-    "meta": "cola/2026-12-26-monja/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-27-bola/video.mp4",
-    "meta": "cola/2026-12-27-bola/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-27-monja-meta/video.mp4",
-    "meta": "cola/2026-12-27-monja-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-28-bola-meta/video.mp4",
-    "meta": "cola/2026-12-28-bola-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-28-buque/video.mp4",
-    "meta": "cola/2026-12-28-buque/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-29-buque-meta/video.mp4",
-    "meta": "cola/2026-12-29-buque-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-29-mohana/video.mp4",
-    "meta": "cola/2026-12-29-mohana/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-30-diablo/video.mp4",
-    "meta": "cola/2026-12-30-diablo/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-30-mohana-meta/video.mp4",
-    "meta": "cola/2026-12-30-mohana-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-31-brujas/video.mp4",
-    "meta": "cola/2026-12-31-brujas/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2026-12-31-diablo-meta/video.mp4",
-    "meta": "cola/2026-12-31-diablo-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-01-brujas-meta/video.mp4",
-    "meta": "cola/2027-01-01-brujas-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-01-perro/video.mp4",
-    "meta": "cola/2027-01-01-perro/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-02-novia/video.mp4",
-    "meta": "cola/2027-01-02-novia/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-02-perro-meta/video.mp4",
-    "meta": "cola/2027-01-02-perro-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-03-novia-meta/video.mp4",
-    "meta": "cola/2027-01-03-novia-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-03-poira/video.mp4",
-    "meta": "cola/2027-01-03-poira/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-04-errante/video.mp4",
-    "meta": "cola/2027-01-04-errante/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-04-poira-meta/video.mp4",
-    "meta": "cola/2027-01-04-poira-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-05-arbol/video.mp4",
-    "meta": "cola/2027-01-05-arbol/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-05-errante-meta/video.mp4",
-    "meta": "cola/2027-01-05-errante-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-06-arbol-meta/video.mp4",
-    "meta": "cola/2027-01-06-arbol-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-06-arriero/video.mp4",
-    "meta": "cola/2027-01-06-arriero/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "yt"
-    ],
-    "hecho": {}
-  },
-  {
-    "video": "cola/2027-01-07-arriero-meta/video.mp4",
-    "meta": "cola/2027-01-07-arriero-meta/meta.json",
-    "canal": "leyendas",
-    "redes": [
-      "fb",
-      "ig"
-    ],
-    "hecho": {}
+ {
+  "video": "cola/2026-11-22-llorona/video.mp4",
+  "meta": "cola/2026-11-22-llorona/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "LtfwYLZJqq8"
   }
+ },
+ {
+  "video": "cola/2026-11-23-silbon/video.mp4",
+  "meta": "cola/2026-11-23-silbon/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "pZFrjopw9bQ"
+  }
+ },
+ {
+  "video": "cola/2026-11-23-llorona-meta/video.mp4",
+  "meta": "cola/2026-11-23-llorona-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "1453685499596573",
+   "ig": "manual"
+  }
+ },
+ {
+  "video": "cola/2026-11-24-silbon-meta/video.mp4",
+  "meta": "cola/2026-11-24-silbon-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "3296188480591208",
+   "ig": "manual"
+  }
+ },
+ {
+  "video": "cola/2026-11-24-tunda/video.mp4",
+  "meta": "cola/2026-11-24-tunda/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "70DbJQFbw_g"
+  }
+ },
+ {
+  "video": "cola/2026-12-01-hqnp-ep2/video.mp4",
+  "meta": "cola/2026-12-01-hqnp-ep2/meta.json",
+  "miniatura": "cola/2026-12-01-hqnp-ep2/miniatura.png",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "clLyx-pPSKc"
+  },
+  "extras_pendientes": true
+ },
+ {
+  "video": "cola/2026-11-25-hqnp-ep1-short1/video.mp4",
+  "meta": "cola/2026-11-25-hqnp-ep1-short1/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "3bKSNoe3pYo"
+  }
+ },
+ {
+  "video": "cola/2026-11-27-hqnp-ep1-short2/video.mp4",
+  "meta": "cola/2026-11-27-hqnp-ep1-short2/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "HQUTdiRpsV8"
+  }
+ },
+ {
+  "video": "cola/2026-11-29-hqnp-ep1-short3/video.mp4",
+  "meta": "cola/2026-11-29-hqnp-ep1-short3/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "FbeQ9Zp7SGo"
+  }
+ },
+ {
+  "video": "cola/2026-12-02-hqnp-ep2-short1/video.mp4",
+  "meta": "cola/2026-12-02-hqnp-ep2-short1/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "_zKLqRv1yrg"
+  }
+ },
+ {
+  "video": "cola/2026-12-04-hqnp-ep2-short2/video.mp4",
+  "meta": "cola/2026-12-04-hqnp-ep2-short2/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "LT3dWJwTbSI"
+  }
+ },
+ {
+  "video": "cola/2026-12-06-hqnp-ep2-short3/video.mp4",
+  "meta": "cola/2026-12-06-hqnp-ep2-short3/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "6b3NCp0CeQI"
+  }
+ },
+ {
+  "video": "cola/2026-11-25-sombreron/video.mp4",
+  "meta": "cola/2026-11-25-sombreron/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "z16aFhQWtdA"
+  }
+ },
+ {
+  "video": "cola/2026-11-25-tunda-meta/video.mp4",
+  "meta": "cola/2026-11-25-tunda-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "2372506420181084",
+   "ig": "manual"
+  }
+ },
+ {
+  "video": "cola/2026-11-26-muelona/video.mp4",
+  "meta": "cola/2026-11-26-muelona/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "KM4_VnZ55As"
+  }
+ },
+ {
+  "video": "cola/2026-11-26-sombreron-meta/video.mp4",
+  "meta": "cola/2026-11-26-sombreron-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "1767761454325959",
+   "ig": "manual"
+  }
+ },
+ {
+  "video": "cola/2026-11-27-candileja/video.mp4",
+  "meta": "cola/2026-11-27-candileja/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "LKVUZPNoLmA"
+  }
+ },
+ {
+  "video": "cola/2026-11-27-muelona-meta/video.mp4",
+  "meta": "cola/2026-11-27-muelona-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "1107118045660048",
+   "ig": "fallo-api"
+  }
+ },
+ {
+  "video": "cola/2026-11-28-hojarasquin/video.mp4",
+  "meta": "cola/2026-11-28-hojarasquin/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "FpXk0l3cqxU"
+  }
+ },
+ {
+  "video": "cola/2026-11-28-candileja-meta/video.mp4",
+  "meta": "cola/2026-11-28-candileja-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "1182621004215078",
+   "ig": "fallo-api"
+  }
+ },
+ {
+  "video": "cola/2026-11-29-mula/video.mp4",
+  "meta": "cola/2026-11-29-mula/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "9J6qR5_eics"
+  }
+ },
+ {
+  "video": "cola/2026-11-29-hojarasquin-meta/video.mp4",
+  "meta": "cola/2026-11-29-hojarasquin-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "1883312355995423",
+   "ig": "fallo-api"
+  }
+ },
+ {
+  "video": "cola/2026-11-30-duende/video.mp4",
+  "meta": "cola/2026-11-30-duende/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "22lBMiLd-hk"
+  }
+ },
+ {
+  "video": "cola/2026-11-30-mula-meta/video.mp4",
+  "meta": "cola/2026-11-30-mula-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "1631694568702375",
+   "ig": "fallo-api"
+  }
+ },
+ {
+  "video": "cola/2026-12-01-pollo/video.mp4",
+  "meta": "cola/2026-12-01-pollo/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "zcXLm7IX5wM"
+  }
+ },
+ {
+  "video": "cola/2026-12-01-duende-meta/video.mp4",
+  "meta": "cola/2026-12-01-duende-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "2140689760150222",
+   "ig": "fallo-api"
+  }
+ },
+ {
+  "video": "cola/2026-12-02-pollo-meta/video.mp4",
+  "meta": "cola/2026-12-02-pollo-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {
+   "fb": "2492054101328681",
+   "ig": "fallo-api"
+  }
+ },
+ {
+  "video": "cola/2026-12-08-hqnp-ep3/video.mp4",
+  "meta": "cola/2026-12-08-hqnp-ep3/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "5O1puNPSVmU"
+  },
+  "miniatura": "cola/2026-12-08-hqnp-ep3/miniatura.png",
+  "extras_pendientes": true
+ },
+ {
+  "video": "cola/2026-12-09-hqnp-ep3-short1/video.mp4",
+  "meta": "cola/2026-12-09-hqnp-ep3-short1/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "rKSE7dF9BMA"
+  }
+ },
+ {
+  "video": "cola/2026-12-11-hqnp-ep3-short2/video.mp4",
+  "meta": "cola/2026-12-11-hqnp-ep3-short2/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-13-hqnp-ep3-short3/video.mp4",
+  "meta": "cola/2026-12-13-hqnp-ep3-short3/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-15-hqnp-ep4/video.mp4",
+  "meta": "cola/2026-12-15-hqnp-ep4/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {},
+  "miniatura": "cola/2026-12-15-hqnp-ep4/miniatura.png"
+ },
+ {
+  "video": "cola/2026-12-16-hqnp-ep4-short1/video.mp4",
+  "meta": "cola/2026-12-16-hqnp-ep4-short1/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-18-hqnp-ep4-short2/video.mp4",
+  "meta": "cola/2026-12-18-hqnp-ep4-short2/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-20-hqnp-ep4-short3/video.mp4",
+  "meta": "cola/2026-12-20-hqnp-ep4-short3/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-22-hqnp-ep5/video.mp4",
+  "meta": "cola/2026-12-22-hqnp-ep5/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {},
+  "miniatura": "cola/2026-12-22-hqnp-ep5/miniatura.png"
+ },
+ {
+  "video": "cola/2026-12-23-hqnp-ep5-short1/video.mp4",
+  "meta": "cola/2026-12-23-hqnp-ep5-short1/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-25-hqnp-ep5-short2/video.mp4",
+  "meta": "cola/2026-12-25-hqnp-ep5-short2/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-27-hqnp-ep5-short3/video.mp4",
+  "meta": "cola/2026-12-27-hqnp-ep5-short3/meta.json",
+  "canal": "historias",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-10-madreagua/video.mp4",
+  "meta": "cola/2026-12-10-madreagua/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "manual"
+  }
+ },
+ {
+  "video": "cola/2026-12-11-caiman/video.mp4",
+  "meta": "cola/2026-12-11-caiman/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {
+   "yt": "manual"
+  }
+ },
+ {
+  "video": "cola/2026-12-11-madreagua-meta/video.mp4",
+  "meta": "cola/2026-12-11-madreagua-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-12-caiman-meta/video.mp4",
+  "meta": "cola/2026-12-12-caiman-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-12-riviel/video.mp4",
+  "meta": "cola/2026-12-12-riviel/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-13-mancarita/video.mp4",
+  "meta": "cola/2026-12-13-mancarita/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-13-riviel-meta/video.mp4",
+  "meta": "cola/2026-12-13-riviel-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-14-bracamonte/video.mp4",
+  "meta": "cola/2026-12-14-bracamonte/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-14-mancarita-meta/video.mp4",
+  "meta": "cola/2026-12-14-mancarita-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-15-bracamonte-meta/video.mp4",
+  "meta": "cola/2026-12-15-bracamonte-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-15-cura/video.mp4",
+  "meta": "cola/2026-12-15-cura/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-16-cura-meta/video.mp4",
+  "meta": "cola/2026-12-16-cura-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-16-tunjo/video.mp4",
+  "meta": "cola/2026-12-16-tunjo/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-17-tunjo-meta/video.mp4",
+  "meta": "cola/2026-12-17-tunjo-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-17-viuda/video.mp4",
+  "meta": "cola/2026-12-17-viuda/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-18-griton/video.mp4",
+  "meta": "cola/2026-12-18-griton/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-18-viuda-meta/video.mp4",
+  "meta": "cola/2026-12-18-viuda-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-19-basilisco/video.mp4",
+  "meta": "cola/2026-12-19-basilisco/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-19-griton-meta/video.mp4",
+  "meta": "cola/2026-12-19-griton-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-20-basilisco-meta/video.mp4",
+  "meta": "cola/2026-12-20-basilisco-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-20-sirena/video.mp4",
+  "meta": "cola/2026-12-20-sirena/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-21-anima/video.mp4",
+  "meta": "cola/2026-12-21-anima/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-21-sirena-meta/video.mp4",
+  "meta": "cola/2026-12-21-sirena-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-22-anima-meta/video.mp4",
+  "meta": "cola/2026-12-22-anima-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-22-patetarro/video.mp4",
+  "meta": "cola/2026-12-22-patetarro/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-23-guando/video.mp4",
+  "meta": "cola/2026-12-23-guando/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-23-patetarro-meta/video.mp4",
+  "meta": "cola/2026-12-23-patetarro-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-24-caballo/video.mp4",
+  "meta": "cola/2026-12-24-caballo/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-24-guando-meta/video.mp4",
+  "meta": "cola/2026-12-24-guando-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-25-caballo-meta/video.mp4",
+  "meta": "cola/2026-12-25-caballo-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-25-machete/video.mp4",
+  "meta": "cola/2026-12-25-machete/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-26-machete-meta/video.mp4",
+  "meta": "cola/2026-12-26-machete-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-26-monja/video.mp4",
+  "meta": "cola/2026-12-26-monja/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-27-bola/video.mp4",
+  "meta": "cola/2026-12-27-bola/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-27-monja-meta/video.mp4",
+  "meta": "cola/2026-12-27-monja-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-28-bola-meta/video.mp4",
+  "meta": "cola/2026-12-28-bola-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-28-buque/video.mp4",
+  "meta": "cola/2026-12-28-buque/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-29-buque-meta/video.mp4",
+  "meta": "cola/2026-12-29-buque-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-29-mohana/video.mp4",
+  "meta": "cola/2026-12-29-mohana/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-30-diablo/video.mp4",
+  "meta": "cola/2026-12-30-diablo/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-30-mohana-meta/video.mp4",
+  "meta": "cola/2026-12-30-mohana-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-31-brujas/video.mp4",
+  "meta": "cola/2026-12-31-brujas/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2026-12-31-diablo-meta/video.mp4",
+  "meta": "cola/2026-12-31-diablo-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-01-brujas-meta/video.mp4",
+  "meta": "cola/2027-01-01-brujas-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-01-perro/video.mp4",
+  "meta": "cola/2027-01-01-perro/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-02-novia/video.mp4",
+  "meta": "cola/2027-01-02-novia/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-02-perro-meta/video.mp4",
+  "meta": "cola/2027-01-02-perro-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-03-novia-meta/video.mp4",
+  "meta": "cola/2027-01-03-novia-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-03-poira/video.mp4",
+  "meta": "cola/2027-01-03-poira/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-04-errante/video.mp4",
+  "meta": "cola/2027-01-04-errante/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-04-poira-meta/video.mp4",
+  "meta": "cola/2027-01-04-poira-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-05-arbol/video.mp4",
+  "meta": "cola/2027-01-05-arbol/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-05-errante-meta/video.mp4",
+  "meta": "cola/2027-01-05-errante-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-06-arbol-meta/video.mp4",
+  "meta": "cola/2027-01-06-arbol-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-06-arriero/video.mp4",
+  "meta": "cola/2027-01-06-arriero/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "yt"
+  ],
+  "hecho": {}
+ },
+ {
+  "video": "cola/2027-01-07-arriero-meta/video.mp4",
+  "meta": "cola/2027-01-07-arriero-meta/meta.json",
+  "canal": "leyendas",
+  "redes": [
+   "fb",
+   "ig"
+  ],
+  "hecho": {}
+ }
 ]
