@@ -25,9 +25,11 @@ jobs:
         env:
           SECRETOS_JSON: ${{ secrets.SECRETOS_JSON }}
         run: |
-          if [ -z "$SECRETOS_JSON" ]; then echo "Falta el secreto SECRETOS_JSON"; exit 1; fi
+          if [ -z "$SECRETOS_JSON" ]; then echo "::notice::Falta el secreto SECRETOS_JSON; no se publica nada."; echo "LISTO=no" >> $GITHUB_ENV; exit 0; fi
           printf '%s' "$SECRETOS_JSON" > secretos.json
+          echo "LISTO=si" >> $GITHUB_ENV
       - name: Publicar
+        if: env.LISTO == 'si'
         run: |
           python publicar.py calendario calendario.json || true
           python publicar.py auto-respuestas || true
@@ -35,6 +37,7 @@ jobs:
           python publicar.py comentarios || true
           rm -f secretos.json
       - name: Guardar estado
+        if: env.LISTO == 'si'
         run: |
           git config user.name "publicador"
           git config user.email "publicador@users.noreply.github.com"
