@@ -483,7 +483,9 @@
   "redes": [
    "yt"
   ],
-  "hecho": {}
+  "hecho": {
+   "yt": "manual"
+  }
  },
  {
   "video": "cola/2026-12-13-mancarita/video.mp4",
@@ -492,7 +494,9 @@
   "redes": [
    "yt"
   ],
-  "hecho": {}
+  "hecho": {
+   "yt": "manual"
+  }
  },
  {
   "video": "cola/2026-12-13-riviel-meta/video.mp4",
@@ -511,7 +515,9 @@
   "redes": [
    "yt"
   ],
-  "hecho": {}
+  "hecho": {
+   "yt": "manual"
+  }
  },
  {
   "video": "cola/2026-12-14-mancarita-meta/video.mp4",
