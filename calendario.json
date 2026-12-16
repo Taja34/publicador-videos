@@ -546,7 +546,9 @@
   "redes": [
    "yt"
   ],
-  "hecho": {}
+  "hecho": {
+   "yt": "manual"
+  }
  },
  {
   "video": "cola/2026-12-16-cura-meta/video.mp4",
